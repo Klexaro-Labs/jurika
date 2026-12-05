@@ -9,7 +9,7 @@ Chat with AI models from different providers in one place. Bring your own API ke
 - **Compare models:** switch models inside a conversation and the chat carries over
 - **Local models:** connect Ollama, LM Studio, Jan, vLLM, llama.cpp and more (desktop)
 - **Custom providers:** add any OpenAI-compatible endpoint
-- **Prompt Protection (optional):** removes personal data and secrets on-device before sending
+- **Prompt Protection (optional):** an option in Jurika's text field that removes personal data and secrets on-device before sending, as used in [Secure Redact](https://www.klexaroredact.com/)
 
 ## Supported providers
 OpenAI, Anthropic, Google Gemini, xAI, Mistral, Cohere, Perplexity, OpenRouter, Groq, Together AI, Fireworks AI, Cerebras, SambaNova, DeepInfra, plus local runners and any OpenAI-compatible service.
