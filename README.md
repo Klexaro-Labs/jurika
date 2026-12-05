@@ -1,0 +1,33 @@
+# Jurika
+
+Chat with AI models from different providers in one place. Bring your own API keys or run models on your own computer. No account needed, and your chats and keys stay on your device.
+
+[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nhhl9674622) · [Website](https://www.klexarolabs.com/jurika.html) · [Support](https://www.klexarolabs.com/jurika-support.html)
+
+## Features
+- **Bring your own keys:** you are billed directly by your provider, with no subscriptions or in-app purchases
+- **Compare models:** switch models inside a conversation and the chat carries over
+- **Local models:** connect Ollama, LM Studio, Jan, vLLM, llama.cpp and more (desktop)
+- **Custom providers:** add any OpenAI-compatible endpoint
+- **Prompt Protection (optional):** removes personal data and secrets on-device before sending
+
+## Supported providers
+OpenAI, Anthropic, Google Gemini, xAI, Mistral, Cohere, Perplexity, OpenRouter, Groq, Together AI, Fireworks AI, Cerebras, SambaNova, DeepInfra, plus local runners and any OpenAI-compatible service.
+
+## Privacy
+Chats are stored in an encrypted local database and keys in your device's secure storage. Prompts go directly to the provider you choose, and there are no servers receiving your content.
+
+## Availability
+| Platform | Status |
+|---|---|
+| Windows | Available |
+| macOS | In review |
+| iOS / iPadOS | In review |
+| Android | In review |
+
+## Contact
+hello@klexarolabs.com
+
+Provider names belong to their owners. Jurika is not affiliated with or endorsed by any of them.
+
+© 2026 Klexaro Labs Pte. Ltd.
