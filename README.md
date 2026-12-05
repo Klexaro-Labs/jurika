@@ -17,6 +17,16 @@ OpenAI, Anthropic, Google Gemini, xAI, Mistral, Cohere, Perplexity, OpenRouter, 
 ## Privacy
 Chats are stored in an encrypted local database and keys in your device's secure storage. Prompts go directly to the provider you choose, and there are no servers receiving your content.
 
+## Local AI setup guides
+Step-by-step guides for running models on your own computer and connecting them to Jurika:
+
+- [Overview: choosing a local server](docs/local_ai_models_test_summary.md)
+- [Ollama](docs/ollama_local_server.md)
+- [llama.cpp](docs/llama_cpp_server.md)
+- [Jan](docs/jan_local_server.md)
+- [AnythingLLM](docs/anything_llm_server.md)
+- [Open WebUI](docs/open_web_ui_server.md)
+
 ## Availability
 | Platform | Status |
 |---|---|
