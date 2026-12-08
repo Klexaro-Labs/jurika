@@ -2,7 +2,7 @@
 
 Chat with AI models from different providers in one place. Bring your own API keys or run models on your own computer. No account needed, and your chats and keys stay on your device.
 
-[Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nhhl9674622) · [Website](https://www.klexarolabs.com/jurika.html) · [Support](https://www.klexarolabs.com/jurika-support.html)
+[Get it on Google Play](https://play.google.com/store/apps/details?id=com.jurika.app) · [Get it on the Microsoft Store](https://apps.microsoft.com/detail/9nhhl9674622) · [Website](https://www.klexarolabs.com/jurika.html) · [Support](https://www.klexarolabs.com/jurika-support.html)
 
 ## Features
 - **Bring your own keys:** you are billed directly by your provider, with no subscriptions or in-app purchases
@@ -31,9 +31,9 @@ Step-by-step guides for running models on your own computer and connecting them 
 | Platform | Status |
 |---|---|
 | Windows | Available |
+| Android | Available on [Google Play](https://play.google.com/store/apps/details?id=com.jurika.app) |
 | macOS | In review |
 | iOS / iPadOS | In review |
-| Android | In review |
 
 ## Contact
 hello@klexarolabs.com
